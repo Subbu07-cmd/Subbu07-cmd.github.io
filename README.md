@@ -8,7 +8,8 @@ I'm a Senior DevOps Engineer and SRE with more than 11 years of experience in Li
 
 | Role | Company | Dates | Location |
 |------|---------|-------|----------|
-| Sr. DevOps Engineer | GE HealthCare | Mar 2025 – Present | Chicago, IL |
+| Sr. DevOps Deployment Operations Engineer | The SSI Group | Nov 2026 – Present | Remote |
+| Sr. DevOps Engineer | GE HealthCare | Mar 2025 – Nov 2026 | Chicago, IL |
 | Sr. DevOps Engineer | Apple | Aug 2023 – Feb 2025 | California |
 | Sr. DevOps Engineer | Stifel Financial Corp. | Sep 2021 – Jul 2023 | St. Louis, MO |
 | DevOps Engineer | State of Alabama | Apr 2018 – Aug 2021 | Montgomery, AL |

@@ -100,7 +100,6 @@ English (Professional) · Telugu (Full Professional) · Urdu, Hindi, Arabic (Nat
 
 ## Contact
 
-- Email: subhaniabdul333@gmail.com
 - LinkedIn: https://www.linkedin.com/in/subhani-abdul-1021a7127
 - GitHub: https://github.com/Subbu07-cmd
 

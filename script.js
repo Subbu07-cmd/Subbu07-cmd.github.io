@@ -11,7 +11,7 @@ const root = document.documentElement, themeBtn = document.getElementById('theme
 const setTheme = t => { root.setAttribute('data-theme', t); themeBtn.innerHTML = t === 'light' ? '&#9790;' : '&#9788;'; };
 let saved = null;
 try { saved = localStorage.getItem('theme'); } catch (e) {}
-setTheme(saved || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'));
+setTheme(saved || 'dark');
 themeBtn.addEventListener('click', () => {
   const next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
   setTheme(next);
